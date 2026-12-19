@@ -1,0 +1,4 @@
+interface:
+  display_name: "信息症候分析学"
+  short_description: "从措辞、行为和数据反推形成条件，解释各方的选择，标明假设并支持追问。"
+  default_prompt: "请用 $info-symptom-analysis 帮我分析一下这份材料。"

@@ -1,6 +1,6 @@
 # no-feed-skills
 
-本仓库收录十四个可独立调用的 Agent Skills。
+本仓库收录十五个可独立调用的 Agent Skills。
 
 ## Skill 列表
 
@@ -45,6 +45,12 @@
 依据六类固定判例审查 AI 回答、评论、分析或论证中的可确认逻辑偏离，逐条列出原文证据和逻辑关系；不做事实裁决、立场评价、反驳、改写或建议。
 
 目录：[`skills/ai-logic-review/`](skills/ai-logic-review/)
+
+### info-symptom-analysis
+
+《信息症候分析学》从一句话、一次选择或一组数据反推事情发生的条件，解释各方为何这样做，以及信息为何以这种方式被看见。每项判断都给出依据，补入的假设就地标明，支持继续推断或换前提重推。
+
+查看 [Skill 目录](skills/info-symptom-analysis/) 和 [使用说明与试用案例](skills/info-symptom-analysis/使用说明与试用案例.md)。
 
 ### interactive-learning
 
@@ -101,7 +107,7 @@
 
 ## 安装
 
-以下命令显式指定安装目标，适合终端、脚本和无终端的 AI 后台任务。只需要某一个 Skill 时，不要使用 `--all`：它会安装仓库中的全部十四个 Skills。
+以下命令显式指定安装目标，适合终端、脚本和无终端的 AI 后台任务。只需要某一个 Skill 时，不要使用 `--all`，它会安装仓库中的全部十五个 Skills。
 
 安装本仓库中的全部 Skills 到安装工具支持的全部 Agent：
 
@@ -131,6 +137,12 @@ npx -y skills add zhj022326-commits/no-feed-skills --skill manuscript-diagnostic
 
 ```bash
 npx -y skills add zhj022326-commits/no-feed-skills --skill ai-logic-review --agent "*" -g
+```
+
+只安装《信息症候分析学》可运行以下命令。
+
+```bash
+npx -y skills add zhj022326-commits/no-feed-skills --skill info-symptom-analysis --agent "*" -g
 ```
 
 只安装信息流学习机完整版：
@@ -170,6 +182,7 @@ git clone --depth 1 https://github.com/zhj022326-commits/no-feed-skills.git
 - 评估开口、寻找理论或把观点变成开口：使用 `$content-production`。
 - 按《内容生产综合模型》诊断稿件：使用 `$manuscript-diagnostic`。
 - 按六类固定判例审查 AI 文本中的可确认逻辑偏离：使用 `$ai-logic-review`。
+- 用 `$info-symptom-analysis` 附上材料。只发材料时先选分析方向，附上具体问题时直接作答。
 - 立即开始互动学习：使用 `$interactive-learning`。
 - 生成或检查情绪修辞角度：使用 `$eight-emotions-four-uses`。
 - 把已有内容改得更有道德情绪传播力：使用 `$moral-emotion`。
@@ -181,6 +194,7 @@ git clone --depth 1 https://github.com/zhj022326-commits/no-feed-skills.git
 ## 运行依赖
 
 - 支持 Agent Skills 的客户端
+- `info-symptom-analysis` 无额外运行依赖，截图和文件的可读范围取决于客户端。
 - `ai-logic-review` 无额外运行依赖；输入中必须包含待审 AI 文本，需要确认跨样本偏差时还应提供可比回答。
 - `manuscript-diagnostic` 无额外运行依赖；包内同时提供理论 DOCX 原件及可检索的 Markdown。更新理论副本时可使用 PowerShell 运行 `scripts/extract-theory.ps1`。
 - `video-interactive-learning` 需要 Python 3.10+ 或 uv、网络和文件读写能力；首次语音识别会下载模型。
