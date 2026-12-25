@@ -1,6 +1,6 @@
 # no-feed-skills
 
-本仓库收录十五个可独立调用的 Agent Skills。
+本仓库收录十六个可独立调用的 Agent Skills。
 
 ## Skill 列表
 
@@ -105,9 +105,21 @@
 | `video-interactive-learning` | 宿主缺少稳定取稿能力，或需要 Skill 自行兜底 | 平台字幕、语音转写，失败时一次抽帧救稿 | Python 3.10+ 或 uv，首次转写需下载模型 |
 | `video-interactive-learning-lite` | 豆包等宿主已原生具备完整视频取稿能力 | 直接调用宿主已有能力 | 无 |
 
+### belief-coach
+
+[`belief-coach`](skills/belief-coach/) 信念构建课程辅导员，依据课程原文答疑，帮助学员梳理利益排序、构建信念和复盘行动。
+
+## belief-coach 使用
+
+单独安装请运行 `npx -y skills add zhj022326-commits/no-feed-skills --skill belief-coach -g`。
+
+调用示例为 `$belief-coach 请结合课程原文解释情感负债的成立条件。`
+
+随包提供课程原文。检索与引文核对脚本使用 Python 3 标准库，重新解析 Word 底本时另需 python-docx。普通对话由模型自审。
+
 ## 安装
 
-以下命令显式指定安装目标，适合终端、脚本和无终端的 AI 后台任务。只需要某一个 Skill 时，不要使用 `--all`，它会安装仓库中的全部十五个 Skills。
+以下命令显式指定安装目标，适合终端、脚本和无终端的 AI 后台任务。只需要某一个 Skill 时，不要使用 `--all`，它会安装仓库中的全部十六个 Skills。
 
 安装本仓库中的全部 Skills 到安装工具支持的全部 Agent：
 

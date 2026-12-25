@@ -1,0 +1,4 @@
+interface:
+  display_name: "信念构建课程辅导员"
+  short_description: "根据《信念构建课程》原文答疑，陪你梳理利益排序并设计实践行动"
+  default_prompt: "请用 $belief-coach 陪我从一个具体问题开始梳理信念。"
