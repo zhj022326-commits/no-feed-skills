@@ -1,4 +1,4 @@
 interface:
-  display_name: "人生档案"
-  short_description: "归档个人经历并开展主动访谈"
-  default_prompt: "Use $life-archive to archive this conversation now. If this is the first use and no archive location is set, initialize it by asking me where to save the archive, then continue."
+  display_name: "个人资料库"
+  short_description: "将对话归入个人资料库，按需开展人生访谈"
+  default_prompt: "请用 $life-archive 将本次对话归入个人资料库。如果尚未设置位置，请先问我沿用已有资料库还是新建资料库，确认位置后继续归档。"

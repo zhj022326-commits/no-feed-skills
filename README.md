@@ -16,9 +16,9 @@
 
 目录：[`skills/self-narrative-restoration/`](skills/self-narrative-restoration/)
 
-### life-archive
+### 个人资料库（life-archive）
 
-维护用户可编辑的 Markdown 人生档案；只在用户明确要求归档当前对话或启动人生访谈时使用。
+维护用户可编辑的 Markdown 个人资料库；只在用户明确要求归档当前对话或启动人生访谈时使用。
 
 目录：[`skills/life-archive/`](skills/life-archive/)
 
@@ -189,7 +189,7 @@ git clone --depth 1 https://github.com/zhj022326-commits/no-feed-skills.git
 
 - 研究问题并组装文章：使用 `$knowledge-assembler`。
 - 还原第一人称自述：使用 `$self-narrative-restoration`。
-- 维护人生档案：使用 `$life-archive`。
+- 维护个人资料库：使用 `$life-archive`。
 - 检查文案是否误伤目标观众：使用 `$three-part-method`。
 - 评估开口、寻找理论或把观点变成开口：使用 `$content-production`。
 - 按《内容生产综合模型》诊断稿件：使用 `$manuscript-diagnostic`。
