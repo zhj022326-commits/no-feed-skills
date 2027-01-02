@@ -6,10 +6,10 @@ intro='以下内容依据《信念构建课程》的原文及其内部逻辑展�
 def load():
     rows=[json.loads(s) for s in (root/'course.jsonl').read_text(encoding='utf8').splitlines()]
     version=(root/'index.md').read_text(encoding='utf8').splitlines()[2]
-    if len(rows)!=370 or any(x['id']!=i or x['version']!=version for i,x in enumerate(rows,1)): raise ValueError
+    if len(rows)!=395 or any(x['id']!=i or x['version']!=version for i,x in enumerate(rows,1)): raise ValueError
     return [None]+rows
 def quote(rows,n,s,path=None):
-    if not 1<=n<=370 or not s or s[-1] not in '。？！': raise ValueError
+    if not 1<=n<=395 or not s or s[-1] not in '。？！': raise ValueError
     row=rows[n]
     t=row['text']
     pos=t.find(s)
@@ -35,8 +35,8 @@ if __name__=='__main__':
         r=load()
         if a[0]=='quote': print(quote(r,int(a[1]),a[2]))
         else:
-            hits={i for i in range(1,371) if any(str(i)==k if k.isdigit() else k in r[i]['text'] for k in a)}
-            for i in sorted({j for h in hits for j in (h-1,h,h+1) if 1<=j<=370}):
+            hits={i for i in range(1,396) if any(str(i)==k if k.isdigit() else k in r[i]['text'] for k in a)}
+            for i in sorted({j for h in hits for j in (h-1,h,h+1) if 1<=j<=395}):
                 print(i,r[i]['chapter'],r[i]['text'])
     except Exception:
         print(stop)
